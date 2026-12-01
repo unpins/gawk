@@ -80,7 +80,7 @@ The [Releases](https://github.com/unpins/gawk/releases) page has standalone bina
 ## Build notes
 
 - **Aliases:** `unpin install gawk` also creates `awk`.
-- **Windows** is built with gawk's own MinGW port (`pc/`), and runs in UTF-8 whatever the system code page.
+- **Windows:** gawk runs in UTF-8 whatever the system code page.
 - **Line editing** in the `--debug` prompt (readline) works on every platform.
 - **Persistent memory** (`GAWK_PERSIST_FILE`, see `pm-gawk.1`) is available on 64-bit Linux and macOS; gawk does not build it for 32-bit Linux or Windows.
 - **Not shipped:** `gawkbug`, a shell script for filing bug reports. `pm-gawk` is not a separate program — it is gawk's persistent-memory mode, and its page is embedded.
